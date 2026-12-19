@@ -2,3 +2,5 @@
 myapp/
 deploy/
 *.tar.gz
+.venv
+.env
